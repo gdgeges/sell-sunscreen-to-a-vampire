@@ -1,0 +1,9 @@
+{"agent_id":"4396dde1-95f3-4137-885a-b3410d5665f4","created_at":1796234936,"input_tokens":1333340,"message_id":"016c559b-65e8-4618-a643-a139707ddbba","model":"ipnext/avocado-5.16-v1","output_tokens":7839}
+{"agent_id":"2dfb3ced-204a-4d04-ac80-ecc7ab1f419b","created_at":1796255380,"input_tokens":922232,"message_id":"7bae5aa2-fe4c-4e6e-a05a-3d7f944149ce","model":"ipnext/avocado-5.16-v1","output_tokens":11298}
+{"agent_id": "545f0c5e-ecfd-4b9b-9b7c-bd8c7d2df8c0", "created_at": 1796271594, "input_tokens": 2693498, "message_id": "59d6ece2-01b8-4df8-a198-50cce9e213a0", "model": "ipnext/avocado-5.16-v1", "output_tokens": 25142}
+{"agent_id": "cf9887fc-dddc-4c89-b73f-5122b11dd659", "created_at": 1796271589, "input_tokens": 2195953, "message_id": "a154b9c8-bc45-7186-0d7f-3f7e345d92ed", "model": "ipnext/avocado-5.17-v2", "output_tokens": 15042}
+{"agent_id": "cf9887fc-dddc-4c89-b73f-5122b11dd659", "created_at": 1796271048, "input_tokens": 66063, "message_id": "72d434a7-d096-ed85-4a66-aab512b9f65f", "model": "ipnext/avocado-5.17-v2", "output_tokens": 218}
+{"agent_id": "cf9887fc-dddc-4c89-b73f-5122b11dd659", "created_at": 1796271029, "input_tokens": 65228, "message_id": "ccd26812-3a41-d888-e081-6bda84aaf464", "model": "ipnext/avocado-5.17-v2", "output_tokens": 105}
+{"agent_id": "cf9887fc-dddc-4c89-b73f-5122b11dd659", "created_at": 1796271019, "input_tokens": 64303, "message_id": "56acfe29-9a0d-547e-77da-675a0c3519ad", "model": "ipnext/avocado-5.17-v2", "output_tokens": 211}
+{"agent_id": "cf9887fc-dddc-4c89-b73f-5122b11dd659", "created_at": 1796271003, "input_tokens": 62672, "message_id": "68f6219e-8383-9bd0-c7f7-1f39d47f1f13", "model": "ipnext/avocado-5.17-v2", "output_tokens": 215}
+{"agent_id": "cf9887fc-dddc-4c89-b73f-5122b11dd659", "created_at": 1796270909, "input_tokens": 266921, "message_id": "99b8ba28-51bc-4127-9ee5-40b3e0b3899d", "model": "ipnext/avocado-5.17-v2", "output_tokens": 7067}
